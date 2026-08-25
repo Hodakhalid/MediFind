@@ -1,0 +1,353 @@
+[
+  {
+    "id": 1,
+    "pharmacyName": "El Salam Pharmacy",
+    "email": "elsalam@example.com",
+    "phone": "01012345678",
+    "location": "Nasr City",
+    "address": "12 Abbas El Akkad St, Nasr City",
+    "latitude": 30.0614,
+    "longitude": 31.3385,
+    "rating": 4.8,
+    "medicines": [
+      {
+        "name": "Panadol Extra",
+        "quantity": 24,
+        "price": 75
+      },
+      {
+        "name": "Brufen 400mg",
+        "quantity": 15,
+        "price": 65
+      },
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 12,
+        "price": 48
+      },
+      {
+        "name": "Vitamin C",
+        "quantity": 30,
+        "price": 90
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "pharmacyName": "Care Plus Pharmacy",
+    "email": "careplus@example.com",
+    "phone": "01098765432",
+    "location": "Heliopolis",
+    "address": "45 El Hegaz St, Heliopolis",
+    "latitude": 30.0915,
+    "longitude": 31.3248,
+    "rating": 4.6,
+    "medicines": [
+      {
+        "name": "Panadol Extra",
+        "quantity": 18,
+        "price": 78
+      },
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 14,
+        "price": 120
+      },
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 20,
+        "price": 50
+      },
+      {
+        "name": "Brufen 400mg",
+        "quantity": 10,
+        "price": 68
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "pharmacyName": "Life Pharmacy",
+    "email": "life@example.com",
+    "phone": "01123456789",
+    "location": "New Cairo",
+    "address": "90 South Teseen St, New Cairo",
+    "latitude": 30.0258,
+    "longitude": 31.4913,
+    "rating": 4.7,
+    "medicines": [
+      {
+        "name": "Panadol Extra",
+        "quantity": 10,
+        "price": 80
+      },
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 8,
+        "price": 125
+      },
+      {
+        "name": "Vitamin D",
+        "quantity": 25,
+        "price": 110
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "pharmacyName": "Green Care Pharmacy",
+    "email": "greencare@example.com",
+    "phone": "01198765432",
+    "location": "Nasr City",
+    "address": "20 Makram Ebeid St, Nasr City",
+    "latitude": 30.0561,
+    "longitude": 31.3422,
+    "rating": 4.5,
+    "medicines": [
+      {
+        "name": "Brufen 400mg",
+        "quantity": 20,
+        "price": 65
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 16,
+        "price": 74
+      },
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 9,
+        "price": 47
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "pharmacyName": "Health Life Pharmacy",
+    "email": "healthlife@example.com",
+    "phone": "01234567890",
+    "location": "Heliopolis",
+    "address": "18 Baghdad St, Heliopolis",
+    "latitude": 30.0872,
+    "longitude": 31.3304,
+    "rating": 4.9,
+    "medicines": [
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 14,
+        "price": 120
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 22,
+        "price": 76
+      },
+      {
+        "name": "Vitamin C",
+        "quantity": 35,
+        "price": 88
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "pharmacyName": "El Noor Pharmacy",
+    "email": "elnoor@example.com",
+    "phone": "01055567890",
+    "location": "Maadi",
+    "address": "15 Road 9, Maadi",
+    "latitude": 29.9602,
+    "longitude": 31.2569,
+    "rating": 4.4,
+    "medicines": [
+      {
+        "name": "Panadol Extra",
+        "quantity": 30,
+        "price": 73
+      },
+      {
+        "name": "Brufen 400mg",
+        "quantity": 18,
+        "price": 64
+      },
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 7,
+        "price": 118
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "pharmacyName": "MediCare Pharmacy",
+    "email": "medicare@example.com",
+    "phone": "01144556677",
+    "location": "Maadi",
+    "address": "25 Street 233, Maadi",
+    "latitude": 29.9784,
+    "longitude": 31.2521,
+    "rating": 4.7,
+    "medicines": [
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 15,
+        "price": 49
+      },
+      {
+        "name": "Vitamin D",
+        "quantity": 20,
+        "price": 105
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 12,
+        "price": 77
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "pharmacyName": "Al Shifa Pharmacy",
+    "email": "alshifa@example.com",
+    "phone": "01077889900",
+    "location": "Abbasia",
+    "address": "30 Ramses St, Abbasia",
+    "latitude": 30.0738,
+    "longitude": 31.2754,
+    "rating": 4.3,
+    "medicines": [
+      {
+        "name": "Brufen 400mg",
+        "quantity": 25,
+        "price": 63
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 20,
+        "price": 72
+      },
+      {
+        "name": "Vitamin C",
+        "quantity": 40,
+        "price": 85
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "pharmacyName": "Care Medical Pharmacy",
+    "email": "caremedical@example.com",
+    "phone": "01266778899",
+    "location": "Abbasia",
+    "address": "10 El Khalifa El Maamoun St, Abbasia",
+    "latitude": 30.0812,
+    "longitude": 31.2891,
+    "rating": 4.6,
+    "medicines": [
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 11,
+        "price": 119
+      },
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 17,
+        "price": 46
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 14,
+        "price": 75
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "pharmacyName": "Future Pharmacy",
+    "email": "future@example.com",
+    "phone": "01033445566",
+    "location": "New Cairo",
+    "address": "55 North Teseen St, New Cairo",
+    "latitude": 30.0174,
+    "longitude": 31.4726,
+    "rating": 4.8,
+    "medicines": [
+      {
+        "name": "Panadol Extra",
+        "quantity": 19,
+        "price": 79
+      },
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 16,
+        "price": 121
+      },
+      {
+        "name": "Vitamin D",
+        "quantity": 28,
+        "price": 108
+      },
+      {
+        "name": "Brufen 400mg",
+        "quantity": 13,
+        "price": 66
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "pharmacyName": "Wellness Pharmacy",
+    "email": "wellness@example.com",
+    "phone": "01122334455",
+    "location": "Nasr City",
+    "address": "8 Mostafa El Nahas St, Nasr City",
+    "latitude": 30.0498,
+    "longitude": 31.3318,
+    "rating": 4.5,
+    "medicines": [
+      {
+        "name": "Vitamin C",
+        "quantity": 45,
+        "price": 87
+      },
+      {
+        "name": "Vitamin D",
+        "quantity": 30,
+        "price": 112
+      },
+      {
+        "name": "Panadol Extra",
+        "quantity": 17,
+        "price": 76
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "pharmacyName": "Trust Pharmacy",
+    "email": "trust@example.com",
+    "phone": "01211223344",
+    "location": "Heliopolis",
+    "address": "22 Korba St, Heliopolis",
+    "latitude": 30.0851,
+    "longitude": 31.3288,
+    "rating": 4.7,
+    "medicines": [
+      {
+        "name": "Brufen 400mg",
+        "quantity": 21,
+        "price": 67
+      },
+      {
+        "name": "Cataflam 50mg",
+        "quantity": 13,
+        "price": 49
+      },
+      {
+        "name": "Augmentin 625mg",
+        "quantity": 9,
+        "price": 122
+      }
+    ]
+  }
+]

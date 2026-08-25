@@ -1,0 +1,389 @@
+* {
+  box-sizing: border-box;
+}
+
+.auth-page {
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #f4f0e6,
+    #e8f1e7
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+   Auth Card
+========================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+
+  background: #ffffff;
+
+  padding: 45px;
+
+  border-radius: 24px;
+
+  border: 1px solid #d8e4d8;
+
+  box-shadow:
+    0 20px 60px rgba(54, 91, 58, 0.12);
+
+  text-align: center;
+}
+
+/* =========================
+   Logo
+========================= */
+
+.auth-logo {
+  font-size: 30px;
+  font-weight: 700;
+
+  color: #29452d;
+
+  margin-bottom: 25px;
+}
+
+.auth-logo span {
+  color: #6f9b72;
+}
+
+/* =========================
+   Heading
+========================= */
+
+.auth-card h1 {
+  margin: 0;
+
+  color: #29452d;
+
+  font-size: 30px;
+}
+
+.auth-subtitle {
+  margin: 10px 0 30px;
+
+  color: #718074;
+
+  font-size: 14px;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.input-group {
+  text-align: left;
+
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #405a44;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #d5dfd5;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 14px;
+
+  color: #29452d;
+
+  background: #ffffff;
+
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #6f9b72;
+
+  box-shadow:
+    0 0 0 3px rgba(111, 155, 114, 0.14);
+}
+
+.input-group input::placeholder {
+  color: #a0aaa1;
+}
+
+/* =========================
+   Options
+========================= */
+
+.auth-options {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 25px;
+
+  font-size: 12px;
+}
+
+.remember {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  color: #718074;
+}
+
+.remember input {
+  accent-color: #6f9b72;
+}
+
+.auth-options a {
+  color: #6f9b72;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.auth-options a:hover {
+  color: #4f7853;
+}
+
+/* =========================
+   Button
+========================= */
+
+.auth-btn {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #6f9b72;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #4f7853;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 8px 20px rgba(79, 120, 83, 0.18);
+}
+
+/* =========================
+   Sign Up
+========================= */
+
+.auth-switch {
+  margin-top: 25px;
+
+  color: #718074;
+
+  font-size: 13px;
+}
+
+.auth-switch a {
+  color: #6f9b72;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.auth-switch a:hover {
+  color: #4f7853;
+}
+
+/* =========================
+   Back Home
+========================= */
+
+.back-home {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  color: #718074;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.back-home:hover {
+  color: #6f9b72;
+}
+
+/* =========================
+   Sign Up Card
+========================= */
+
+.signup-card {
+  max-width: 500px;
+}
+
+/* =========================
+   User Type
+========================= */
+
+.user-type {
+  text-align: left;
+
+  margin-bottom: 25px;
+}
+
+.user-type > p {
+  margin-bottom: 10px;
+
+  color: #405a44;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.type-options {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+.type-option {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 14px;
+
+  border: 1px solid #d5dfd5;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.type-option:hover {
+  background: #f2f7f2;
+
+  border-color: #6f9b72;
+}
+
+.type-option.selected {
+  background: #e8f1e7;
+
+  border-color: #6f9b72;
+}
+
+.type-option input {
+  accent-color: #6f9b72;
+}
+
+.type-option > span {
+  font-size: 21px;
+}
+
+.type-option div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.type-option strong {
+  color: #405a44;
+
+  font-size: 12px;
+}
+
+.type-option small {
+  color: #89968b;
+
+  font-size: 9px;
+}
+
+/* =========================
+   Opening & Closing Time
+========================= */
+
+.time-fields {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 500px) {
+
+  .auth-page {
+    padding: 20px;
+  }
+
+  .auth-card {
+    padding: 35px 25px;
+  }
+
+  .type-options,
+  .time-fields {
+    grid-template-columns: 1fr;
+  }
+
+}
