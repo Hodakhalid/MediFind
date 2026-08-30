@@ -1,0 +1,405 @@
+/* =========================================
+   DASHBOARD
+========================================= */
+
+.dashboard {
+  width: 100%;
+}
+
+/* =========================================
+   DASHBOARD HEADER
+========================================= */
+
+.dashboard-header {
+  width: 100%;
+
+  /* نفس خلفية الصفحة */
+  background: #F8F5EC !important;
+
+  border-radius: 15px;
+  /* ترتيب العناصر رأسي */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  margin-bottom: 26px;
+  position: static !important;
+}
+
+
+/* =========================================
+   DASHBOARD GREETING
+========================================= */
+
+.dashboard-header h1 {
+  margin: 0;
+
+  color: #183b29 !important;
+
+  font-size: 27px;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================
+   DASHBOARD DESCRIPTION
+========================================= */
+
+.dashboard-header p {
+  display: block;
+
+  margin: 7px 0 0;
+
+  color: var(--text-light);
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  text-align: left;
+}
+/* =========================================
+   REQUESTED CARD
+========================================= */
+
+.requested-card {
+  background: var(--white);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-lg);
+
+  padding: 24px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================
+   REQUESTED HEADER
+========================================= */
+
+.requested-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-bottom: 20px;
+}
+
+.requested-header h2 {
+  color: var(--text-dark);
+
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.requested-header p {
+  margin-top: 5px;
+
+  color: var(--text-light);
+
+  font-size: 11px;
+}
+
+
+/* =========================================
+   VIEW ALL
+========================================= */
+
+.view-all {
+  color: var(--primary);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.view-all:hover {
+  color: var(--primary-dark);
+}
+
+/* Medicines */
+/* =========================================
+   REQUESTED MEDICINES LIST
+========================================= */
+
+.requested-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+/* =========================================
+   REQUESTED ITEM
+========================================= */
+.requested-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 13px;
+
+  background: var(--primary-light);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-md);
+
+  transition: 0.2s ease;
+}
+
+.requested-item:hover {
+  background: var(--white);
+
+  border-color: var(--primary);
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   MEDICINE INFO
+========================================= */
+
+.medicine-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--white);
+
+  color: var(--primary);
+
+  border-radius: var(--radius-sm);
+}
+.medicine-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--white);
+
+  color: var(--primary);
+
+  border-radius: var(--radius-sm);
+}
+
+
+/* =========================================
+   MEDICINE ICON
+========================================= */
+
+.medicine-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--primary-light);
+
+  color: var(--primary);
+
+  border-radius: var(--radius-sm);
+}
+
+
+/* =========================================
+   MEDICINE NAME
+========================================= */
+
+.medicine-info h3 {
+  color: var(--text-dark);
+
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.medicine-info span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: var(--muted);
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   ORDER COUNT
+========================================= */
+
+.order-count {
+  text-align: right;
+}
+
+.order-count strong {
+  display: block;
+
+  color: var(--text-dark);
+
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.order-count span {
+  color: var(--muted);
+
+  font-size: 9px;
+}
+/* =========================================
+   PENDING RESERVATIONS
+========================================= */
+/* =========================================
+   PENDING RESERVATIONS
+========================================= */
+
+.pending-box {
+  margin-top: 18px;
+  padding: 16px;
+
+  background: var(--primary-light);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================
+   PENDING INFO
+========================================= */
+
+.pending-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/* =========================================
+   PENDING ICON
+========================================= */
+
+.pending-icon {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--white);
+
+  color: var(--green);
+
+  border-radius: var(--radius-sm);
+}
+
+
+/* =========================================
+   PENDING TEXT
+========================================= */
+
+.pending-info h3 {
+  color: var(--text-dark);
+
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.pending-info p {
+  margin-top: 3px;
+
+  color: var(--text-light);
+
+  font-size: 10px;
+}
+
+
+/* =========================================
+   PENDING NUMBER
+========================================= */
+
+.pending-number {
+  margin: 14px 0;
+
+  color: var(--primary);
+
+  font-size: 26px;
+  font-weight: 750;
+}
+
+
+/* =========================================
+   PENDING BUTTON
+========================================= */
+
+.pending-button {
+  width: 100%;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--primary);
+
+  color: var(--white);
+
+  border: none;
+  border-radius: var(--radius-sm);
+
+  font-size: 12px;
+  font-weight: 650;
+
+  transition: 0.2s ease;
+}
+
+.pending-button:hover {
+  background: var(--primary-dark);
+
+  transform: translateY(-1px);
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================
+   VIEW ALL
+========================================= */
+
+.view-all {
+  display: block;
+
+  margin-top: 18px;
+  padding-top: 14px;
+
+  border-top: 1px solid var(--border);
+
+  text-align: center;
+
+  color: var(--primary);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.view-all:hover {
+  color: var(--primary-dark);
+}

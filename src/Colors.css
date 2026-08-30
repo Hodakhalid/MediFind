@@ -1,0 +1,19 @@
+:root {
+  --bg-main: #f5f3e9;          /* الخلفية العاجية الفاتحة */
+  --header-bg: #133a2b;        /* الأخضر الداكن للهيدر والشريط السفلي */
+  --text-dark: #133a2b;        /* لون النصوص الرئيسية */
+  --accent-orange: #ff8c69;     /* اللون السلموني/البرتقالي لكارت Reservations والبحث */
+  --accent-yellow: #fcd074;     /* الأصفر الداكن لكارت Favorites */
+  --accent-green-dark: #2d5a44;/* الأخضر الداكن لكارت Find Medicine */
+  --accent-green-olive: #6b7c52;/* الأخضر الزيتوني لكارت Nearby Pharmacies */
+  --card-bg: #fdfbf7;          /* خلفية الحاويات الفاتحة */
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
