@@ -1,0 +1,356 @@
+/* =========================================
+   MEDIFIND - NEARBY PHARMACIES
+   MOBILE FIRST
+========================================= */
+
+.nearby-page {
+  min-height: 100vh;
+  padding-bottom: 90px;
+
+  background: #f4f0e6;
+
+  color: #183b29;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.nearby-main {
+  padding: 25px 18px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.nearby-header {
+  margin-bottom: 20px;
+}
+
+.nearby-label {
+  margin: 0 0 5px;
+
+  color: #789c62;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.nearby-header h1 {
+  margin: 0 0 7px;
+
+  color: #183b29;
+
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.nearby-header > p:last-child {
+  margin: 0;
+
+  color: #78847b;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   LOCATION INFO
+========================================= */
+
+.location-info {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 22px;
+
+  padding: 14px;
+
+  background: #e6edda;
+
+  border-left: 4px solid #183b29;
+
+  border-radius: 14px;
+}
+
+.location-icon {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  background: #dce8d2;
+
+  border-radius: 11px;
+
+  font-size: 20px;
+}
+
+.location-info strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #183b29;
+
+  font-size: 14px;
+}
+
+.location-info p {
+  margin: 0;
+
+  color: #647265;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   PHARMACY CARD
+========================================= */
+
+.nearby-pharmacy-card {
+  display: flex;
+
+  gap: 13px;
+
+  margin-bottom: 14px;
+
+  padding: 15px;
+
+  background: #fffaf1;
+
+  border: 1px solid #e5ddcd;
+
+  border-radius: 17px;
+
+  box-shadow:
+    0 6px 18px rgba(24, 59, 41, 0.07);
+
+  transition: 0.25s ease;
+}
+
+.nearby-pharmacy-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #a9bd9b;
+
+  box-shadow:
+    0 12px 25px rgba(24, 59, 41, 0.13);
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.nearby-pharmacy-icon {
+  width: 65px;
+  height: 65px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #dce8d2;
+
+  border-radius: 15px;
+
+  font-size: 30px;
+}
+
+
+/* =========================================
+   INFO
+========================================= */
+
+.nearby-pharmacy-info {
+  min-width: 0;
+
+  flex: 1;
+}
+
+.nearby-title-row {
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 8px;
+}
+
+.nearby-title-row h2 {
+  min-width: 0;
+
+  margin: 0;
+
+  color: #183b29;
+
+  font-size: 17px;
+  font-weight: 900;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pharmacy-rating {
+  flex-shrink: 0;
+
+  color: #806d3d;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   LOCATION
+========================================= */
+
+.nearby-location {
+  margin: 7px 0 3px;
+
+  color: #55745b;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nearby-address {
+  margin: 0;
+
+  color: #8a958c;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   MEDICINE COUNT
+========================================= */
+
+.nearby-medicine-count {
+  margin-top: 9px;
+}
+
+.nearby-medicine-count span {
+  display: inline-block;
+
+  padding: 5px 8px;
+
+  background: #e6edda;
+
+  border-radius: 8px;
+
+  color: #47713e;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   ACTION
+========================================= */
+
+.nearby-actions {
+  display: flex;
+
+  margin-top: 11px;
+}
+
+.nearby-view-button {
+  width: 100%;
+
+  min-height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #183b29;
+
+  color: #fff8ed;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  transition: 0.2s ease;
+}
+
+.nearby-view-button:hover {
+  background: #3f7049;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 600px) {
+
+  .nearby-main {
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 30px 25px;
+  }
+
+}
+
+
+/* =========================================
+   DESKTOP
+========================================= */
+
+@media (min-width: 900px) {
+
+  .nearby-page {
+    padding-bottom: 0;
+  }
+
+  .nearby-main {
+    max-width: 900px;
+
+    padding: 40px 30px;
+  }
+
+  .nearby-pharmacy-card {
+    padding: 18px;
+  }
+
+  .nearby-pharmacy-icon {
+    width: 80px;
+    height: 80px;
+
+    font-size: 35px;
+  }
+
+  .nearby-title-row h2 {
+    font-size: 20px;
+  }
+
+}
